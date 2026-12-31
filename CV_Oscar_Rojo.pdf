@@ -1,74 +1,495 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/Producer (pypdf)
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Type /Catalog
+/Pages 2 0 R
 >>
 endobj
 4 0 obj
 <<
-/Contents 8 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 7 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
 >>
 endobj
 5 0 obj
 <<
-/PageMode /UseNone /Pages 7 0 R /Type /Catalog
+/Length 8678
 >>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 56 771.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL (OSCAR ROJO MART\315N) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 758.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (Analista de datos en banca | SQL \267 Teradata \267 Python \267 ETL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 731.3898 cm
+q
+BT 1 0 0 1 0 16.5 Tm 13.5 TL /F1 10.5 Tf 0 0 0 rg (San Sebasti\341n \267 610749834 \267 zumaia@gmail.com) Tj  T* (linkedin.com/in/oscar-rojo-martin \267 www.oscarrojo.es) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 708.8898 cm
+q
+.121569 .435294 .290196 rg
+BT 1 0 0 1 0 2 Tm /F2 11.5 Tf 13.5 TL (PERFIL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 706.1898 cm
+q
+.7 w
+1 J
+.121569 .435294 .290196 RG
+n 0 0 m 483.2756 0 l S
+Q
+Q
+q
+1 0 0 1 56 678.1898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.5 Tm /F1 10.5 Tf 13.5 TL (Analista de datos que conoce la banca desde dentro: 17 a\361os en el sector, hasta subdirector, y m\341s de) Tj T* (6 en datos con SQL, Teradata, Python y ETL.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 659.6898 cm
+q
+BT 1 0 0 1 0 3 Tm 13.5 TL /F2 10.5 Tf 0 0 0 rg (Claves:) Tj /F1 10.5 Tf ( SQL Server \267 Teradata \267 Python \267 PySpark \267 ETL \267 Power BI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 637.1898 cm
+q
+.121569 .435294 .290196 rg
+BT 1 0 0 1 0 2 Tm /F2 11.5 Tf 13.5 TL (EXPERIENCIA) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 634.4898 cm
+q
+.7 w
+1 J
+.121569 .435294 .290196 RG
+n 0 0 m 483.2756 0 l S
+Q
+Q
+q
+1 0 0 1 56 602.4898 cm
+q
+BT 1 0 0 1 0 16.5 Tm 13.5 TL /F2 10.5 Tf 0 0 0 rg (Analista de datos \267 Inetum) Tj /F1 10.5 Tf  T* (Mondrag\363n \267 03/2023 \226 actualidad) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 588.9898 cm
+q
+BT 1 0 0 1 1 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 3 Tm /F1 10.5 Tf 13.5 TL .5 0 Td (Traduzco la normativa bancaria en c\341lculos y variables sobre SQL Server y Teradata.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 56 575.4898 cm
+q
+BT 1 0 0 1 1 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 3 Tm /F1 10.5 Tf 13.5 TL .5 0 Td (Desarrollo ETL \(DTSX, ISPAC, BTEQ\) y optimizo procesos de c\341lculo SQL.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 56 561.9898 cm
+q
+BT 1 0 0 1 1 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 3 Tm /F1 10.5 Tf 13.5 TL .5 0 Td (Mejoro flujos de datos hist\363ricos.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 56 529.9898 cm
+q
+BT 1 0 0 1 0 16.5 Tm 13.5 TL /F2 10.5 Tf 0 0 0 rg (Profesor de Big Data & Business Intelligence \267 Universidad de Deusto \(DBS\)) Tj /F1 10.5 Tf  T* (Donostia \267 03/2025 \226 08/2025) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 516.4898 cm
+q
+BT 1 0 0 1 1 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 3 Tm /F1 10.5 Tf 13.5 TL .5 0 Td (Impart\355 Aprendizaje Estad\355stico y Aprendizaje Autom\341tico con R, RStudio y Jupyter.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 56 484.4898 cm
+q
+BT 1 0 0 1 0 16.5 Tm 13.5 TL /F2 10.5 Tf 0 0 0 rg (Analista de datos \267 Galde.App) Tj /F1 10.5 Tf  T* (Donostia \267 03/2022 \226 03/2023) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 470.9898 cm
+q
+BT 1 0 0 1 1 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 3 Tm /F1 10.5 Tf 13.5 TL .5 0 Td (Extraje KPIs y cre\351 cuadros de mando.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 56 457.4898 cm
+q
+BT 1 0 0 1 1 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 3 Tm /F1 10.5 Tf 13.5 TL .5 0 Td (Desarroll\351 proyectos en la nube con Python y AWS.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 56 425.4898 cm
+q
+BT 1 0 0 1 0 16.5 Tm 13.5 TL /F2 10.5 Tf 0 0 0 rg (Analista de datos, Calidad \267 Accenture) Tj /F1 10.5 Tf  T* (Bilbao \267 07/2021 \226 03/2022) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 411.9898 cm
+q
+BT 1 0 0 1 1 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 3 Tm /F1 10.5 Tf 13.5 TL .5 0 Td (Evalu\351 variables y procesos de gesti\363n de datos en el sector financiero.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 56 398.4898 cm
+q
+BT 1 0 0 1 1 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 3 Tm /F1 10.5 Tf 13.5 TL .5 0 Td (Gestion\351 y optimic\351 procesos con PySpark, SQL y Teradata.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 56 366.4898 cm
+q
+BT 1 0 0 1 0 16.5 Tm 13.5 TL /F2 10.5 Tf 0 0 0 rg (Analista de datos \(pr\341cticas\) \267 XABET.net) Tj /F1 10.5 Tf  T* (Donostia \267 02/2020 \226 01/2021) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 352.9898 cm
+q
+BT 1 0 0 1 1 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 3 Tm /F1 10.5 Tf 13.5 TL .5 0 Td (Analic\351 datos y elabor\351 informes en proyectos sanitarios y e\363licos.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 56 339.4898 cm
+q
+BT 1 0 0 1 1 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 3 Tm /F1 10.5 Tf 13.5 TL .5 0 Td (Desarroll\351 ETL con Python.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 56 307.4898 cm
+q
+BT 1 0 0 1 0 16.5 Tm 13.5 TL /F2 10.5 Tf 0 0 0 rg (Subdirector y analista de riesgos \267 Banco Popular) Tj /F1 10.5 Tf  T* (Bilbao \267 07/2002 \226 09/2019) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 293.9898 cm
+q
+BT 1 0 0 1 1 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 3 Tm /F1 10.5 Tf 13.5 TL .5 0 Td (Valor\351 el riesgo de clientes y gestion\351 el seguimiento y la recuperaci\363n de impagos.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 56 280.4898 cm
+q
+BT 1 0 0 1 1 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 3 Tm /F1 10.5 Tf 13.5 TL .5 0 Td (Asesor\351 en materia financiera y comercialic\351 productos financieros y de protecci\363n.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 56 266.9898 cm
+q
+BT 1 0 0 1 1 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 3 Tm /F1 10.5 Tf 13.5 TL .5 0 Td (Dirig\355 equipos y la administraci\363n de una oficina bancaria.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 56 244.4898 cm
+q
+.121569 .435294 .290196 rg
+BT 1 0 0 1 0 2 Tm /F2 11.5 Tf 13.5 TL (FORMACI\323N) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 241.7898 cm
+q
+.7 w
+1 J
+.121569 .435294 .290196 RG
+n 0 0 m 483.2756 0 l S
+Q
+Q
+q
+1 0 0 1 56 227.2898 cm
+q
+BT 1 0 0 1 0 3 Tm 13.5 TL /F2 10.5 Tf 0 0 0 rg (M\341ster en Data Science) Tj /F1 10.5 Tf ( \267 Universitat Oberta de Catalunya \267 2019 \226 2023) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 213.7898 cm
+q
+BT 1 0 0 1 0 3 Tm 13.5 TL /F2 10.5 Tf 0 0 0 rg (Programa de Big Data) Tj /F1 10.5 Tf ( \267 Universidad de Deusto \267 2019 \226 2020) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 200.2898 cm
+q
+BT 1 0 0 1 0 3 Tm 13.5 TL /F2 10.5 Tf 0 0 0 rg (M\341ster en Big Data y BI) Tj /F1 10.5 Tf ( \267 UNED \267 2016 \226 2017) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 186.7898 cm
+q
+BT 1 0 0 1 0 3 Tm 13.5 TL /F2 10.5 Tf 0 0 0 rg (Licenciado en Administraci\363n y Direcci\363n de Empresas) Tj /F1 10.5 Tf ( \267 UPV/EHU) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 173.2898 cm
+q
+BT 1 0 0 1 0 3 Tm 13.5 TL /F2 10.5 Tf 0 0 0 rg (Diplomado en Ciencias Empresariales) Tj /F1 10.5 Tf ( \267 UPV/EHU) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 150.7898 cm
+q
+.121569 .435294 .290196 rg
+BT 1 0 0 1 0 2 Tm /F2 11.5 Tf 13.5 TL (COMPETENCIAS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 148.0898 cm
+q
+.7 w
+1 J
+.121569 .435294 .290196 RG
+n 0 0 m 483.2756 0 l S
+Q
+Q
+q
+1 0 0 1 56 133.5898 cm
+q
+BT 1 0 0 1 0 3 Tm 13.5 TL /F2 10.5 Tf 0 0 0 rg (Datos y ETL:) Tj /F1 10.5 Tf ( SQL, SQL Server, Teradata, DTSX, BTEQ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 120.0898 cm
+q
+BT 1 0 0 1 0 3 Tm 13.5 TL /F2 10.5 Tf 0 0 0 rg (Programaci\363n:) Tj /F1 10.5 Tf ( Python, PySpark, R, Bash/Shell, Django) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 106.5898 cm
+q
+BT 1 0 0 1 0 3 Tm 13.5 TL /F2 10.5 Tf 0 0 0 rg (Visualizaci\363n:) Tj /F1 10.5 Tf ( Power BI, Tableau) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 93.08976 cm
+q
+BT 1 0 0 1 0 3 Tm 13.5 TL /F2 10.5 Tf 0 0 0 rg (Cloud:) Tj /F1 10.5 Tf ( AWS \(S3, EC2, Redshift\), Google Cloud, Microsoft Azure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 79.58976 cm
+q
+BT 1 0 0 1 0 3 Tm 13.5 TL /F2 10.5 Tf 0 0 0 rg (Herramientas:) Tj /F1 10.5 Tf ( Jupyter, RStudio, VS Code, Visual Studio, PyCharm, GitHub, Sourcetree, Linux/Unix) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56 66.08976 cm
+q
+BT 1 0 0 1 0 3 Tm 13.5 TL /F2 10.5 Tf 0 0 0 rg (Idiomas:) Tj /F1 10.5 Tf ( Espa\361ol \(nativo\), Ingl\351s \(B2\), Euskera \(A2\)) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.121569 0.435294 0.290196 rg
+BT
+/F2-0 11.5 Tf
+13.8 TL
+ET
+BT
+1 0 0 1 56 51.8898 Tm
+(CERTIFICACIONES) Tj
+T*
+ET
+0.121569 0.435294 0.290196 RG
+0.7 w
+n
+56 47.8898 m
+539.3 47.8898 l
+S
+0 0 0 rg
+BT
+/F2-0 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 56 33.8898 Tm
+(Agentic AI MOOC \050Mastery Tier\051) Tj
+T*
+ET
+BT
+/F1-0 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 207.69 33.8898 Tm
+( \267 Berkeley RDI \267 2025     ) Tj
+T*
+ET
+BT
+/F2-0 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 319.41 33.8898 Tm
+(IFRS 9) Tj
+T*
+ET
+BT
+/F1-0 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 350.53 33.8898 Tm
+( \267 Udemy \267 2026) Tj
+T*
+ET
+BT
+/F2-0 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 56 20.8898 Tm
+(Pensamiento cr\355tico) Tj
+T*
+ET
+BT
+/F1-0 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 151.03 20.8898 Tm
+( \267 Tecnol\363gico de Monterrey \267 2026) Tj
+T*
+ET
+Q
+
+endstream
 endobj
 6 0 obj
 <<
-/Author (Oscar Rojo Mart\355n) /CreationDate (D:20261223231108+01'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261223231108+01'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (CV Oscar Rojo Mart\355n) /Trapped /False
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 7 0 obj
 <<
-/Count 1 /Kids [ 4 0 R ] /Type /Pages
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2316
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
-stream
-Gb!#]?$Dbt'>DerR&`Bq*_Ht\YkMo25u[MP)V<>R075!si[=uPPseO5]K^k+"L^n^&3&9[p84gC/Nko]bbLR,JHHB)o5@e4$kkUGMZC;L>QX3E>tE6`8rgV+U&(7-!+C]M?E`7=ZoIo*jHp0]Gr/1pD7Agt;S^CY(L0IKjdM/i(\)/mKA"6@$TK6PP.?AG&''c:6h7iQjl=b/+&;BR[eI^3hW?*EfY2q(l+^lX)).RZWA%ic19@tg_I.ptMW+RHIlr@o)ha:aJMXBHokD!<=.E:jO-6hME#rbE]8$[r)FC]_@XM@sgK4KI(c-ui!_YuF?5M.i#07+_rLVWC52MP.VYJJKJSB#"]J,-uUeX\<=-?FX=&15+iA/C3NSrFd9nA"momXBZ\$gRXT@cQ?RcO)ZOgU=0r1FRDfCRgI(MpSLTRQAQ!q%rJk_BF;UY4Bn]+^aN7_9=$\331Jrm@KRVanu/\:AJCZe`t=^k!KbLH>`LYHd\JmVLn4N)'h0^6Jh!c?Mr(a#0&9,5$#oPi.#k$3AJd!**8K3Co;_/hFNLH7)iJ1+MRc2&&+<&i-c_:aaUSWt%c_dj2?0"LU/K>\ds*D-d\L^)cR<VK\Z!mN,\pEdU78+6J*NB0%AR@No]GGUdp7lZe-&f52_^X8J7h(f"8>HXW*M0BQ[7AK&f?d>-+[d!ff_mf"+K3c8Hj-Zig)4<>-_3-2rm.Z4O/1-@V\//*7gpB%N.LuY&9NpFO:FT]FY.WJ3>S@,oGn+H&H52^*!])#CdCfdCh+eGG_1cn4LhTS>^F,0VnZ[Hd8ae4h'S<\:If=Ao2.'TF)Fk-kVFeYZmJ+Btj\V)iqkiG6.,Y5W\Ue0/1QDrWGH/i]Ng1u#umuQ/:A,;Q`Xk.jDX5)ruPPC%>PB],*=YNODO7Qj`"(*K\coV^f_,DPgQBHu$Zj.)K2aFPal>q!j"c(:6]WR3lBRWCHdM*HRjml5@h#;aq%aDG]i0QiPTj\Ao'#n,4IY2&X.3ha-KIN)IF@fS,Wmpm`kRA,%Vj%,-R$:Kg*OK6;5Mi$)A'VS`'K:*^YB&+VR1HEVM1X>ikG23gU#qs8_dFbrbNKt\-4ib&1VG7Q9f]<D4WK]DS*S?^ds'QjJm#1tN9[U\03;pX`.9Z2p:A",;,;2'&UU`c*?I&H%U,^3D*dKBc>0:ZoN_bDM#U0s=tET<k+7VV/TE,;S1?;:pn8;h_uGBR)B2_/YB<QNC+ap;PRCEfmHUOa?h'hE\W7$rZ`.NPW4H^og'lDo0NAIcT4:6W0/0RI(2?a@-H"V>L7qZ`n`U2?V$Y62-=5TAR[1n!3k?YP[Ue,J)(mAU/>Y`Sb!WAiHVGQQC4eK%7W5HiFMl5Cm#$Rq(q*+0o$b"&(HeGc02T:+8n]qS'hts'+'3je1)NK;c%nDOr`m]<V^<cH9Pl#PkI[oh:?-sV1mJI"5]XNq_CSQ-a[JK()g?$@0r#'`>('WH2ZJV#`:Nj**Jr9GjA$9t[D7&Uj:<PC]PD_"%Ce\k6&AiaY2(75.>K?ZPrTTbb+c5QGl&kkKDKH/F8Og01@I$ECR1*q[bI&23@.?:M-Mr<`+\,8UkO8t/#+):+DJA1!iJ-IUr<Zo&#Q)UF'b&f"0(VNaufk3<^c\#>HPrW*8q&5.Ga.M9(8o=8[uAF[&YsV+"<B(^,XUC61C<W(fN_eVHtV,9"HdDj;;i::e%:m(YOs[i0Q9sCtItoC1[.r#iimfPID@7o>,)qpKXnE9'^Y_*WD5LM<fo)qs6>o\J_S"+uJ[\)],DO[r$I=>PB$rKb[iDLo@[qKGDd*[]V8I/N8sg4B:p`aD:S4B@0KY?OC&rAfpj`n/j^<#B657\;p/V3IBL>Y;aA5I@remj"88YK+WfS(f;r2JP4=&8m"]*`\kiRKCiBc=C5-hClF7:+;2jfD4#c9M;EYqKcGClE9imoEaI7O8(>>@)d%^OS@f,smkcip`JQC]31iZsRC1&:kB;3\o1Kc"H(OCfhqN9f(aWgUN5)L7=KslTY6K)p1=p9MlSRsWXs2BngkW,6n#Tg80sb8DjjcqM7Io5cnMOoOh?qX:?JrWF<9h<j>q<qk-%H/UDA$sB#,gp(LP<Qchdl43gP95,<t+[qlramZ>RP-hP?7BSc&XG9ja<I00L)u'S>Lm2I]6^o[qXP<H^3.5NdED.G=2^QW]n)ieOr%KgCDIZp`.2-B>fDEl*+<_Y")Pq'Gd3:or_P%&G&eq6jZ1232<SQIe&?Cn#\61JsU_1P#5QP[j%!9lMXfpo+'4_IBIu^@8#(Ikg";6lBS<4?Zg'BmgRutLq:J27t1VHC3MQ~>endstream
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
 endobj
 xref
-0 9
+0 10
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000524 00000 n 
-0000000592 00000 n 
-0000000889 00000 n 
-0000000948 00000 n 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000113 00000 n 
+0000000162 00000 n 
+0000000417 00000 n 
+0000009147 00000 n 
+0000009254 00000 n 
+0000009361 00000 n 
+0000009473 00000 n 
 trailer
 <<
-/ID 
-[<06e4f7fa392aae21cf4f8e122a654411><06e4f7fa392aae21cf4f8e122a654411>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 6 0 R
-/Root 5 0 R
-/Size 9
+/Size 10
+/Root 3 0 R
+/Info 1 0 R
 >>
 startxref
-3355
+9585
 %%EOF
